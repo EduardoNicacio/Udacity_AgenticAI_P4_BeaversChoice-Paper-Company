@@ -1,0 +1,189 @@
+request_id,request_date,cash_balance,inventory_value,status,response
+1,2025-04-01,31222.289999999997,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no cash balance check yet.
+2,2025-04-03,31222.289999999997,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient stock for all requested items.
+3,2025-04-04,31222.289999999997,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no restock cost info available.
+4,2025-04-05,31472.289999999997,18777.710000000003,fulfilled,"Thank you for choosing Beaver’s Choice Paper Company!  
+We’ve received your order for 500 sheets of high‑quality recycled cardstock (various colors) and 250 sheets of A4 printer paper. Your items are scheduled to arrive on **April 19, 2025**. Please find the full invoice below.
+
+---
+
+```
+Invoice No: INV-2025-004
+Date: 2025-04-05
+
+Bill/Ship To:
+Name:    [placeholder]
+Address: [placeholder]
+Email:   [placeholder]
+
+Items:
+Qty   Description                                 Unit Price    Line Total
+500   High‑quality recycled cardstock (various colors) $0.50        $250.00
+250   A4 printer paper                            $0.10         $25.00
+
+Subtotal:                                   $275.00
+Discount (5%):                              -$13.75
+Total Amount Due:                           $261.25
+
+Expected Delivery Date: 2025-04-19
+
+Thank you for your business! We look forward to serving you again soon.
+```
+
+---"
+5,2025-04-05,31472.289999999997,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and we need to check cash balance before reordering.
+6,2025-04-06,31472.289999999997,18777.710000000003,unfulfilled,"Cannot fulfill order at this time. Justification: Insufficient inventory and we cannot confirm delivery by April 15, 2025."
+7,2025-04-07,31472.289999999997,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no available cash balance information to determine if we can reorder.
+8,2025-04-07,31472.289999999997,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no cash balance check yet.
+9,2025-04-07,31567.289999999997,18777.710000000003,fulfilled,"Thank you for your order! We’re pleased to confirm that we will deliver the requested paper supplies on **April 10, 2025**. Below is your invoice for the purchase.
+
+---
+
+```
+Invoice No: INV-2025-004
+Date: 2025-04-07
+
+Bill/Ship To:
+Name:    [placeholder]
+Address: [placeholder]
+Email:   [placeholder]
+
+Items:
+Qty   Description                          Unit Price    Line Total
+200   A4 White Printer Paper (sheets)      $0.05         $10.00
+100   A3 Glossy Paper (sheets)             $0.10         $10.00
+50    Kraft Paper Envelopes – 100% Recycled (packets) $1.50     $75.00
+
+Subtotal:                                   $95.00
+Volume Discount (5% on paper items):        -$4.75
+Urgency Surcharge (2% of discounted subtotal): +$1.81
+Total Amount Due:                           $92.06
+
+Expected Delivery Date: 2025-04-10
+
+Thank you for choosing Beaver’s Choice Paper Company! We appreciate your business and look forward to serving you again.
+```"
+13,2025-04-08,31614.789999999997,18777.710000000003,fulfilled,"Thank you for your order! We’re pleased to confirm the purchase of 500 sheets of **A4 Printing Paper** and 200 sheets of **Cardstock**, with delivery scheduled for **April 13, 2025** (A4) and **April 15, 2025** (Cardstock). Please find your invoice below.
+
+---
+
+```
+Invoice No: INV-2025-004
+Date: 2025-04-08
+
+Bill/Ship To:
+Name:    [placeholder]
+Address: [placeholder]
+Email:   [placeholder]
+
+Items:
+Qty   Description                Unit Price    Line Total
+500   A4 Printing Paper          $0.095        $47.50
+200   Cardstock                  $0.275        $55.00
+
+Subtotal:                                   $102.50
+Total Amount Due:                            $102.50
+
+Expected Delivery Dates:
+A4 Printing Paper: 2025-04-13
+Cardstock:         2025-04-15
+
+Thank you for choosing Beaver’s Choice Paper Company!
+```"
+12,2025-04-08,31614.789999999997,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no cash balance check yet.
+10,2025-04-08,31662.289999999997,18777.710000000003,fulfilled,"Thank you for your order!  
+We confirm the purchase of **500 sheets of High‑Quality Glossy Paper** and **300 sheets of Sturdy Cardstock**, scheduled to arrive on **April 12, 2025** and **April 13, 2025** respectively—well before your requested deadline of April 15, 2025.  
+Please find your invoice below.
+
+```
+Invoice No: INV-2025-004
+Date: 2025-04-08
+
+Bill/Ship To:
+Name:    [placeholder]
+Address: [placeholder]
+Email:   [placeholder]
+
+Items:
+Qty   Description                 Unit Price    Discount     Net Unit Price    Line Total
+500   High‑Quality Glossy Paper   $0.10         5 %          $0.095           $47.50
+300   Sturdy Cardstock            $0.15        10 %          $0.135           $40.50
+
+Subtotal:                                   $88.00
+Discounts Applied:
+  Glossy Paper (5%)                         -$2.50
+  Cardstock (10%)                           -$3.75
+Total Amount Due:                            $81.75
+
+Expected Delivery Date: 2025-04-13
+
+Thank you for shopping with us!
+```"
+11,2025-04-08,31732.59,18777.710000000003,fulfilled,"Thank you for your order! We confirm your purchase of 500 sheets of A3 Glossy paper and 300 sheets of A4 Matte paper, scheduled for delivery on **2025‑04‑15** (inventory will arrive by 2025‑04‑12). Please find your invoice below.  
+
+---  
+
+```
+Invoice No: INV-2025-004
+Date: 2025-04-08
+
+Bill/Ship To:
+Name:    [placeholder]
+Address: [placeholder]
+Email:   [placeholder]
+
+Items:
+Qty   Description            Unit Price    Line Total
+500   A3 Glossy paper        $0.095/sheet  $47.50
+300   A4 Matte paper         $0.076/sheet  $22.80
+
+Subtotal:                                   $70.30
+Discount (5% volume):                       -$3.52
+Total Amount Due:                           $66.78
+
+Expected Delivery Date: 2025-04-15
+
+Thank you for shopping with us!
+```"
+14,2025-04-09,32265.090000000004,18777.710000000003,fulfilled,"Thank you for your order! We’re excited to supply the high‑quality paper for your upcoming performance.  
+Your purchase of 5,000 sheets of A4 paper, 2,000 sheets of poster paper in various colors, and 500 sheets of cardstock has been confirmed. The items will be delivered on **15 April 2025** as requested. Please find the detailed invoice below.
+
+---
+
+```
+Invoice No: INV-2025-0045
+Date: 2025-04-09
+
+Bill/Ship To:
+Name:    [placeholder]
+Address: [placeholder]
+Email:   [placeholder]
+
+Items:
+Qty     Description                     Unit Price    Line Total
+5000    A4 paper (high‑quality, 5 000)   $0.05         $250.00
+2000    Poster paper (various colors)   $0.10         $200.00
+500     Cardstock                       $0.20         $100.00
+
+Subtotal:                                   $550.00
+Volume discount (5%):                      -$27.50
+Expedited delivery surcharge:               +$10.00
+-----------------------------------------------
+Total Amount Due:                           $532.50
+
+Expected Delivery Date: 2025-04-15
+
+Thank you for choosing Beaver’s Choice Paper Company!
+```
+
+If you have any questions or need further assistance, feel free to contact us at (555) 123‑4567 or reply to this email.
+
+Best regards,
+
+Beaver’s Choice Paper Company 🚀"
+15,2025-04-12,32265.090000000004,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and insufficient cash balance for restocking.
+16,2025-04-13,32265.090000000004,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no cash balance check yet.
+17,2025-04-14,32265.090000000004,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Stock levels are below requested quantities and cash balance is not checked yet.
+18,2025-04-14,32265.090000000004,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no restock plan yet.
+19,2025-04-15,32265.090000000004,18777.710000000003,unfulfilled,Cannot fulfill order at this time. Justification: Insufficient inventory and no cash balance check yet.
+20,2025-04-17,32265.090000000004,18777.710000000003,unfulfilled,"Cannot fulfill order at this time. Justification: Insufficient inventory and we cannot confirm delivery by May 15, 2025 without reordering."
